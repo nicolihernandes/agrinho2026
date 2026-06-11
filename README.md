@@ -29,3 +29,5 @@ Site educativo sobre agricultura sustentável, preservação ambiental e equilí
 Após alguns minutos o site estará disponível em:
 
 https://nicolihernandes.github.io/agrinho2026/
+
+https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/
